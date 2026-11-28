@@ -89,6 +89,18 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [EPI Recorder](https://epilabs.org/)
+An open-source SDK and CLI (Apache-2.0) that records AI agent runs (OpenAI, Anthropic, LangChain, pytest) and seals each decision into a portable, offline-verifiable `.epi` file using SHA-256, Ed25519, and optional RFC 3161 timestamps.
+
+<details>
+
+### Links
+- [Web](https://epilabs.org/)
+- [GitHub](https://github.com/mohdibrahimaiml/epi-recorder)
+- [PyPI](https://pypi.org/project/epi-recorder/)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
