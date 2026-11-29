@@ -122,6 +122,19 @@ An open-source observability platform for GPT-3. Allows to track usage, costs, a
 
 </details>
 
+## [VeritasGraph](https://github.com/bibinprathap/VeritasGraph)
+VeritasGraph is a governed, on-prem GraphRAG and knowledge-graph framework for AI agents. It provides ontology-guided extraction, source provenance, strict citation-aware answers, answer receipts, and read-only structured-data access through a local MCP server.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/bibinprathap/VeritasGraph)
+- [PyPI MCP server](https://pypi.org/project/veritasgraph-mcp/)
+- [Documentation](https://bibinprathap.github.io/VeritasGraph/)
+- License: MIT
+
+</details>
+
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
 
