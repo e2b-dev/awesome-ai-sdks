@@ -220,4 +220,15 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Zelo AI Native](https://github.com/JinPen-G/Zelo/tree/main/packages/ai-native-server)
 
+Optional TypeScript components in Zelo OS for tenant-scoped AI tasks, persistent run/step records, human approvals, and a model gateway with a shared budget ledger. Hosts provide the authenticated user context, database, model configuration, and business tools.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/JinPen-G/Zelo)
+- [Server components and integration notes](https://github.com/JinPen-G/Zelo/tree/main/packages/ai-native-server)
+- [Host setup](https://github.com/JinPen-G/Zelo#quick-start)
+
+</details>
