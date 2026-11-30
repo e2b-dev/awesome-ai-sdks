@@ -60,6 +60,19 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [agent-fault-check (afc)](https://github.com/evhu-dev/agent-fault-check)
+Deterministic chaos-testing CLI and GitHub Action for AI agents calling HTTP tool APIs—injects `commit_then_fail` (502/timeout after DB commit), `fail_before_upstream`, and `malformed_json` faults and asserts real Postgres state and tool-call budgets in CI.
+
+<details>
+
+### Links
+- [Web](https://afc.evhu.net)
+- [GitHub](https://github.com/evhu-dev/agent-fault-check)
+- [Benchmarks](https://afc.evhu.net/benchmarks.html)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
