@@ -122,6 +122,24 @@ An open-source observability platform for GPT-3. Allows to track usage, costs, a
 
 </details>
 
+## [Importly](https://www.importly.io)
+An API that turns any video or audio link into files, transcripts and metadata, so an agent can pull media from YouTube, TikTok, podcasts and 1,000+ other sites. The same key works over MCP, and it runs from servers and agent sandboxes where datacenter IPs usually get blocked. Free to try, no card.
+
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://www.importly.io)
+- [Docs](https://www.importly.io/docs)
+- [MCP server](https://mcp.importly.io/mcp)
+
+
+
+</details>
+
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
 
