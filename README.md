@@ -171,7 +171,7 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 </details>
 
 ## [Mobilebox](https://mobilebox.dev)
-Hosted MCP server and REST API for cloud Android phones that AI agents drive: install an APK, read the screen as numbered elements, tap, type and swipe, take screenshots, and park a phone to keep its apps and logins.
+Hosted MCP server and REST API for mobile sandboxes that AI agents drive: cloud Android phones, iPhone and iPad simulators and real Android devices. Install an APK or iOS build, read the screen as numbered elements, tap, type and swipe, take screenshots, and park a phone to keep its apps and logins.
 
 <details>
 
