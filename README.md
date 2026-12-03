@@ -204,6 +204,23 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 </details>
 
+## [tinyagent](https://github.com/riverlee798/tinyagent)
+Readable ReAct agent loop (~600 LOC TypeScript) with bilingual from-scratch lessons, zero-key playground, and a Python twin — agents you can teach in one sitting.
+<details>
+
+<!-- ### Description -->
+- Explicit `<thought>` / `<tool_call>` / `<final_answer>` protocol
+- Offline `DemoProvider` + OpenAI-compatible live provider
+- Hosted live-trace playground with shareable `?replay=` permalinks
+
+### Links
+- [Web](https://riverlee798.github.io/tinyagent/)
+- [GitHub](https://github.com/riverlee798/tinyagent)
+
+
+
+</details>
+
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
 An open source library for building AI-powered user interfaces.
