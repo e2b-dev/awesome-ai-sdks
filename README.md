@@ -74,6 +74,22 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [Bumblebeez](https://bumblebeez.ai/go/gh-awesomesdks?to=billing)
+Hosted remote Chromium browser sessions and MCP infrastructure for AI agents, powered by BrowserBox.
+
+<details>
+
+<!-- ### Description -->
+- Isolated, disposable Chromium sessions per agent task over WebSockets and MCP (`Batch` $0.07/hr, `Instant` / `Live` $0.41/hr, `Anywhere` $1.29/hr; $0.25 starter credit with no card required)
+- Live browser view and human handoff when an agent hits login or verification steps
+
+### Links
+- [Web & Billing](https://bumblebeez.ai/go/gh-awesomesdks?to=billing)
+- [BrowserBox](https://browserbox.io/)
+
+
+</details>
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
