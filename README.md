@@ -170,6 +170,22 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [PlumbCheck](https://github.com/stepan4002/plumbcheck)
+Open-source (MIT) regression tests for what AI agents do with tools. A JSON contract lists allowed, forbidden and approval-gated tool calls; every call is replayed from fixtures, so tests run in CI with zero live tool calls and catch wrong arguments, forbidden actions and prompt injections hidden in tool results. JS/TS and Python, MCP fixture server, GitHub Action.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [GitHub](https://github.com/stepan4002/plumbcheck)
+- [Web](https://stepan4002.github.io/plumbcheck/)
+
+
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
