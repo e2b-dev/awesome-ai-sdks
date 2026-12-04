@@ -170,6 +170,22 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [MindForge](https://github.com/opok-ops/MindForge)
+Lifelong memory for AI agents: a local-first, AES-256-GCM encrypted memory layer in one SQLite file, with an MCP server (90 tools), CLI, REST API and Python SDK.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://opok-ops.github.io/MindForge/)
+- [GitHub](https://github.com/opok-ops/MindForge)
+- [PyPI](https://pypi.org/project/mindforge-memory/)
+
+</details>
+
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
