@@ -89,6 +89,24 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [FastJudge0](https://arbazkhan971.github.io/fastjudge0/)
+Drop-in Judge0 code execution sandbox engine in Rust using Linux `isolate --cg` (11 native languages, 19,729 cases/min on 16 vCPU) with native Streamable HTTP MCP (`/mcp`), OpenAI/Anthropic tool schemas, and zero-dependency Python & TypeScript SDKs.
+
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://arbazkhan971.github.io/fastjudge0/)
+- [GitHub](https://github.com/arbazkhan971/fastjudge0)
+- [OpenAPI 3.1](https://arbazkhan971.github.io/fastjudge0/openapi.yaml)
+
+
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
