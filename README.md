@@ -60,6 +60,20 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [Agent Revision Lab](https://github.com/linkangjun/agent-revision-lab)
+Agent Revision Lab is an experimental (alpha) TypeScript harness for human-in-the-loop agent writes. It binds each human approval to a specific goal revision, so a changed goal invalidates stale approvals, and it looks up lost write receipts by operation ID instead of resending the write. Intended for trusted single-user local setups; not production-ready.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/linkangjun/agent-revision-lab)
+- [Browser demo](https://linkangjun.github.io/agent-revision-lab/try/)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
