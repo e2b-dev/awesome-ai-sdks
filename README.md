@@ -104,6 +104,20 @@ Fixie is a platform for conversational AI that enables to build agents in any la
 
 </details>
 
+## [Global Visions Agent Data](https://globalvisions.it/agent-data/)
+
+Open-source MCP server (16 live tools), zero-dependency Python CLI/SDK, and HTTP 402 / OpenAPI 3.0.3 data feeds for autonomous AI agents (EU TED tenders, US SEC EDGAR, Polymarket spreads, DeFiLlama, OSV CVEs, openFDA, ClinicalTrials.gov, Federal Register, USGS/EONET, ECB FX, plus free `llms.txt` GEO & EU AI Act auditors).
+
+<details>
+
+### Links
+- [Web](https://globalvisions.it/agent-data/)
+- [GitHub (MCP Server)](https://github.com/lrnzsp/globalvisions-agent-data-mcp)
+- [GitHub (Python CLI)](https://github.com/lrnzsp/globalvisions-data-cli)
+- [Glama Directory](https://glama.ai/mcp/servers/lrnzsp/globalvisions-agent-data-mcp)
+
+</details>
+
 ## [Helicone](https://www.helicone.ai/)
 An open-source observability platform for GPT-3. Allows to track usage, costs, and latency with one line of code.
 
