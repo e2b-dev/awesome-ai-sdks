@@ -122,6 +122,20 @@ An open-source observability platform for GPT-3. Allows to track usage, costs, a
 
 </details>
 
+## [ISH (Isolated State Harness)](https://ish-harness.github.io/)
+
+Rust-powered AI agent runtime and durable workflow engine with native SDKs for Python, TypeScript, Rust, Go, C#, and Java, embedded SQLite WAL persistence, approval snapshots, and MCP/A2A/ACP/AG-UI protocol support.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://ish-harness.github.io/)
+- [GitHub](https://github.com/ish-harness/ish-harness)
+
+</details>
+
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
 
