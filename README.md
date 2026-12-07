@@ -74,7 +74,7 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
-## [Causal Bazaar](https://store-v2.206.189.67.53.sslip.io)
+## [Causal Bazaar](https://bazaar.fastmesh.dev)
 Zero-dependency Python 3.12+ and TypeScript/Node x402 (Base Mainnet USDC) buyer SDKs plus a 5-meta-tool (`<4.5KB`) Streamable HTTP MCP capability marketplace.
 
 <details>
@@ -82,7 +82,7 @@ Zero-dependency Python 3.12+ and TypeScript/Node x402 (Base Mainnet USDC) buyer 
 <!-- ### Description -->
 
 ### Links
-- [Web](https://store-v2.206.189.67.53.sslip.io)
+- [Web](https://bazaar.fastmesh.dev)
 - [GitHub](https://github.com/pjrpjr/causal-bazaar)
 - [Python & TS x402 Buyer SDKs (v2.1.0)](https://github.com/pjrpjr/causal-bazaar/releases/tag/v2.1.0)
 - [Official MCP Registry (2.0.0)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pjrpjr%2Fcausal-bazaar/versions/2.0.0)
