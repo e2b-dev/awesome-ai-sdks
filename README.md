@@ -220,4 +220,18 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Mint Modeler](https://mint.gg/)
+
+REST API and hosted remote MCP server (`https://mcp.mint.gg/mcp`) for AI 3D model generation, GLB revision, and searching 8,573+ free CC0 3D models.
+
+<details>
+
+### Links
+- [Web](https://mint.gg/)
+- [Docs](https://docs.mint.gg)
+- [OpenAPI Spec](https://api.mint.gg/openapi.json)
+- [GitHub](https://github.com/mintdotgg/mint-api-skill)
+
+</details>
+
 
