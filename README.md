@@ -122,6 +122,23 @@ An open-source observability platform for GPT-3. Allows to track usage, costs, a
 
 </details>
 
+## [helping.io](https://helping.io)
+Hosted AI gateway with an Open Responses API. Manages each conversation for you and remembers each of an agent's users, so an agent sends only the new turn.
+
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://helping.io)
+- [Docs](https://docs.helping.io/)
+
+
+
+</details>
+
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
 
