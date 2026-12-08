@@ -89,6 +89,20 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [FastAgent](https://github.com/fastagent-sh/fastagent)
+Durable TypeScript runtime for production AI agents with built-in HITL approvals, pluggable local/cloud sandboxes (including E2B), MCP, and resumable streams.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://fastagent.sh)
+- [GitHub](https://github.com/fastagent-sh/fastagent)
+- [Docs](https://fastagent.sh/docs)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
