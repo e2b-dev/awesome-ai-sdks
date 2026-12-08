@@ -220,4 +220,15 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent)
 
+MIT-licensed MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`), OpenAPI 3.0.3, and cross-IDE Agent Skill giving AI agents spend-capped virtual Visa/Mastercard cards (3-D Secure), 150+ country travel eSIMs, ~20,000 gift cards, and KYT screening with zero crypto-withdrawal endpoints.
+
+<details>
+
+### Links
+- [Web](https://api-docs.imbawallet.com/agent)
+- [GitHub](https://github.com/IMBAwallet/agent-mcp)
+- [OpenAPI 3.0.3](https://imbawallet.com/openapi/agent.json)
+
+</details>
