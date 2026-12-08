@@ -170,6 +170,19 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Lusor](https://lusor.ai/)
+TypeScript SDK and API for AI agents that use real iPhone and Android apps: scrape, map, crawl, interact and agent tasks.
+
+<details>
+
+### Links
+- [Web](https://lusor.ai/)
+- [Docs](https://docs.lusor.ai/)
+- [npm](https://www.npmjs.com/package/@lusor/sdk)
+- [GitHub](https://github.com/lusor-ai/lusor)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
