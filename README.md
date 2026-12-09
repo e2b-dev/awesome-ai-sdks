@@ -122,6 +122,22 @@ An open-source observability platform for GPT-3. Allows to track usage, costs, a
 
 </details>
 
+## [Hemmingway Cloud](https://cloud.hemmingway.io/)
+OpenAI-compatible inference platform and lightweight JavaScript/TypeScript and Python SDKs for AI agents, streaming tool-calling, structured outputs, and MCP integrations (`qwen4-35b` at 1,500 tok/s, 1M context, and `hemmingway-1.5` for natural prose).
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://cloud.hemmingway.io/)
+- [GitHub](https://github.com/lukeckprobierts)
+    - [hemmingway-ai-sdk (JS/TS)](https://github.com/lukeckprobierts/hemmingway-ai-sdk)
+    - [hemmingway-python (Python)](https://github.com/lukeckprobierts/hemmingway-python)
+    - [hemmingway-mcp-server (MCP)](https://github.com/lukeckprobierts/hemmingway-mcp-server)
+
+</details>
+
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
 
