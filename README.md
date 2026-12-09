@@ -89,6 +89,18 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [Clearstream MCP](https://github.com/badisimo99/clearstream-mcp)
+MIT-licensed Model Context Protocol (MCP) server exposing 20 pure-HTTP (`256 MB` RAM, cookie-free) web data and RAG extraction tools for AI agents (YouTube transcripts/chapters, LinkedIn jobs/companies, Google Ads/Trends/News, Reddit, Amazon, Shopify, SEC EDGAR Form 4/XBRL, 6-in-1 ATS job boards, technical SEO/GEO audit, email verification).
+
+<details>
+
+### Links
+- [Web](https://apify.com/clearstream)
+- [GitHub](https://github.com/badisimo99/clearstream-mcp)
+- [Official MCP Registry](https://registry.modelcontextprotocol.io)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
