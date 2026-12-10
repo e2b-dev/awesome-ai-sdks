@@ -170,6 +170,23 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Ptechstack](https://github.com/TranNhatPhi/ptechstack)
+Open-source Rust CLI and Progressive Disclosure workflow engine that compiles one source of truth (Agent Skills, workflows, and hard safety policies) across Claude Code, Gemini CLI, Codex, and ChatGPT Web — cutting always-on input token overhead by ~88% with built-in token budget auditing and Git worktree isolation.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/TranNhatPhi/ptechstack)
+    - [Claude Code Pack](https://github.com/TranNhatPhi/ptechstack-claude-pack)
+    - [Next.js Pack](https://github.com/TranNhatPhi/ptechstack-nextjs-pack)
+    - [Python AI Pack](https://github.com/TranNhatPhi/ptechstack-python-ai-pack)
+    - [Rust Pack](https://github.com/TranNhatPhi/ptechstack-rust-pack)
+    - [Community Pack Template](https://github.com/TranNhatPhi/ptechstack-pack-template)
+
+
+</details>
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
