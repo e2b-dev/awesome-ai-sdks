@@ -104,6 +104,25 @@ Fixie is a platform for conversational AI that enables to build agents in any la
 
 </details>
 
+## [Floo](https://getfloo.com/)
+
+Floo is a platform for building and running production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP. Its Python SDK, floo-sandbox, gives agents isolated code-execution sandboxes through the Floo API, with a sandbox API modeled on Modal's Python Sandbox API, so agent code can run in a managed sandbox instead of on a local machine. Install it with `pip install floo-sandbox`.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://getfloo.com/)
+- [GitHub](https://github.com/getfloo)
+- [PyPI](https://pypi.org/project/floo-sandbox/)
+- [Docs](https://getfloo.com/docs/guides/mcp)
+
+
+
+</details>
+
 ## [Helicone](https://www.helicone.ai/)
 An open-source observability platform for GPT-3. Allows to track usage, costs, and latency with one line of code.
 
