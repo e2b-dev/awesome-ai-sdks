@@ -56,6 +56,7 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
     - [Tereza Tizkova](https://twitter.com/tereza_tizkova) (Growth & Community)
     - [Jakub Novak](https://twitter.com/_jcube) (Software Engineer)
 - [Discord](https://discord.com/invite/U7KEcGErtQ)
+- [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured datasets, and MCP support for teams and AI agents.
 
 </details>
 
