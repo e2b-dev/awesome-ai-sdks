@@ -61,7 +61,7 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 
 
 ## [AdaptOrch](https://adaptorch.com)
-AdaptOrch is a review layer for AI coding agents. It records what an agent actually ran - inputs, model, tool steps, command outputs, status, skipped checks and artifacts - so a reviewer can verify a claim like "tests pass" against recorded evidence instead of the agent's own summary. Access is over MCP or the REST API; the $0 Starter tier covers 50 admitted runs per month.
+AdaptOrch is a review layer for AI coding agents. It records what an agent actually ran - inputs, model, tool steps, command outputs, status, skipped checks and artifacts - so a reviewer can verify a claim like "tests pass" against recorded evidence instead of the agent's own summary. Access is over MCP, CLI, or the REST API; the Free tier includes 30 Zero-Source local receipts per month with no card required, and paid hosted plans start with a 14-day free trial.
 
 <details>
 
