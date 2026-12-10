@@ -170,6 +170,17 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Operator Harness](https://github.com/cainky/operator-harness)
+Local CLI runtime and MCP sandbox for coding agents, with Docker execution, command policies, budget limits, and hash-chained JSONL run logs.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/cainky/operator-harness)
+- [Security model and limitations](https://github.com/cainky/operator-harness/blob/main/SECURITY.md)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
