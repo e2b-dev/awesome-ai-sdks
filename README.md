@@ -220,4 +220,14 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [oleg-x402-tools](https://x402.fored.id)
+Production x402 v2 pay-per-call agent verification and developer utility gateway exposing 338 HTTP routes and 671 MCP tools (DNS/TLS, HTTP security headers, OpenAPI linting, RDAP, and supply-chain audits) settled via Base USDC.
 
+<details>
+
+### Links
+- [Web](https://x402.fored.id)
+- [MCP Endpoint](https://x402.fored.id/mcp)
+- [x402 Discovery](https://x402.fored.id/.well-known/x402.json)
+
+</details>
