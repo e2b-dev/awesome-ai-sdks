@@ -22,6 +22,18 @@ Discussion and feedback appreciated! :heart:
 ## Have anything to add?
 You have something to add or improve about our list? Do it via pull request.
 
+## [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+Deterministic static security auditor for AI agents: JSON/ABI/GitHub-repo audits ($0.01), deep ABI/repo security scans ($0.10), Solana token audit ($0.05), address risk ($0.02) and market pulse ($0.01) — 5 pay-per-call x402 endpoints in USDC on Base, no API keys or signup.
+
+<details>
+
+### Links
+- [Web](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+- [Discovery](https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402)
+- [OpenAPI](https://x402-audit-api.mud-decimal-451.workers.dev/openapi.json)
+
+</details>
+
 ## Who's behind this?
 This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b is building an operation system of AI agents - that is, a set of tools, environments, SDKs and APIs. E2b is agnostic to your tech stack and aims to work with any tooling for building AI agents.
 
