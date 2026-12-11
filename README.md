@@ -74,6 +74,19 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [AskedNotTrained](https://github.com/radelqui/asked-not-trained)
+A code gate for AI agents. Before an agent works on a request, a judge model compares its plan with the owner's words, as typed, and answers ON-SPEC, OFF-SPEC or UNCLEAR with the failing line; a client hook blocks writes until the plan is on-spec. Open source (AGPL v3), a fork of GeneralStaff.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/radelqui/asked-not-trained)
+
+
+</details>
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
