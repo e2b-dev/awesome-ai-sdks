@@ -11,7 +11,6 @@
 	</p>
 </h1>
 
-
 <img src="/assets/visual.png" width="100%" alt="SDKs Repo Visual" />
 
 Welcome to our list of [AI agents](https://github.com/e2b-dev/awesome-ai-agents) SDKs. A database of SDKs, frameworks, libraries, and tools for creating, monitoring, debugging and deploying autonomous [AI agents](https://github.com/e2b-dev/awesome-ai-agents)
@@ -21,18 +20,6 @@ Discussion and feedback appreciated! :heart:
 
 ## Have anything to add?
 You have something to add or improve about our list? Do it via pull request.
-
-## [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
-Deterministic static security auditor for AI agents: JSON/ABI/GitHub-repo audits ($0.01), deep ABI/repo security scans ($0.10), Solana token audit ($0.05), address risk ($0.02) and market pulse ($0.01) — 5 pay-per-call x402 endpoints in USDC on Base, no API keys or signup.
-
-<details>
-
-### Links
-- [Web](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
-- [Discovery](https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402)
-- [OpenAPI](https://x402-audit-api.mud-decimal-451.workers.dev/openapi.json)
-
-</details>
 
 ## Who's behind this?
 This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b is building an operation system of AI agents - that is, a set of tools, environments, SDKs and APIs. E2b is agnostic to your tech stack and aims to work with any tooling for building AI agents.
@@ -46,15 +33,12 @@ This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b 
 Feel free to reach out to us at [hello@e2b.dev](mailto:hello@e2b.dev).
 Check out also our database of [AI agents](https://github.com/e2b-dev/awesome-ai-agents).
 
-
 ## [E2B](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-sdks)
 E2b is an operating system for AI agents, that is, a set of tools, APIs, and cloud environments for  agents.
-
 
 <details>
 
 <!-- ### Description -->
-
 
 ### Links
 - [Web](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-sdks)
@@ -71,7 +55,6 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 
 </details>
 
-
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
@@ -82,9 +65,7 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 ### Links
 - [Web](https://www.agentops.ai/)
 
-
 </details>
-
 
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
@@ -112,27 +93,34 @@ Fixie is a platform for conversational AI that enables to build agents in any la
 ### Links
 - [Web](https://docs.fixie.ai/agents/)
 
-
-
 </details>
 
 ## [Helicone](https://www.helicone.ai/)
 An open-source observability platform for GPT-3. Allows to track usage, costs, and latency with one line of code.
 
-
 <details>
 
 <!-- ### Description -->
-
 
 ### Links
 - [Web](https://www.helicone.ai/)
 - [GitHub](https://github.com/Helicone/helicone)
 - [Linkedin](https://www.linkedin.com/company/helicone/)
 
+</details>
 
+## [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+Deterministic static security auditor for AI agents: JSON/ABI/GitHub-repo audits ($0.01), deep ABI/repo security scans ($0.10), Solana token audit ($0.05), address risk ($0.02) and market pulse ($0.01) — 5 pay-per-call x402 endpoints in USDC on Base, no API keys or signup.
+
+<details>
+
+### Links
+- [Web](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+- [Discovery](https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402)
+- [OpenAPI](https://x402-audit-api.mud-decimal-451.workers.dev/openapi.json)
 
 </details>
+
 
 ## [Langchain](https://www.langchain.com/)
 LangChain is a framework designed to simplify the creation of applications using large language models.
@@ -141,12 +129,9 @@ LangChain is a framework designed to simplify the creation of applications using
 
 <!-- ### Description -->
 
-
 ### Links
 - [Web](https://www.langchain.com/)
 - [GitHub](https://github.com/langchain-ai/langchain)
-
-
 
 </details>
 
@@ -157,28 +142,21 @@ Langfuse is an open-source analytics for LLM apps. The analytics is currently in
 
 <!-- ### Description -->
 
-
 ### Links
 - [Web](https://langfuse.com/)
 - [GitHub](https://github.com/langfuse/langfuse)
-
-
 
 </details>
 
 ## [LangSmith](https://smith.langchain.com/)
 A unified platform for debugging, testing, evaluating, and monitoring LLM applications. LangSmith is now in closed beta. 
 
-
 <details>
 
 <!-- ### Description -->
 
-
 ### Links
 - [Web](https://smith.langchain.com/)
-
-
 
 </details>
 
@@ -190,12 +168,9 @@ SID is a YC S23 company that makes data infrastructure for AI easy by letting AI
 
 <!-- ### Description -->
 
-
 ### Links
 - [Web](https://www.sid.ai/)
 - [Twitter](https://twitter.com/try_sid)
-
-
 
 </details>
 
@@ -212,8 +187,6 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 - [Twitter](https://twitter.com/GetSteamship)
 - [Discord](https://discord.com/invite/dR5fHvxSNg)
 
-
-
 </details>
 
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
@@ -224,12 +197,9 @@ An open source library for building AI-powered user interfaces.
 
 <!-- ### Description -->
 
-
 ### Links
 - [Web](https://sdk.vercel.ai/docs)
 - [GitHub](https://github.com/vercel-labs/ai)
 
-
 </details>
-
 
