@@ -1,236 +1,236 @@
 
-<h1 glign="center">
-	:gift: gwesome SDKs For gI ggents
-	<p glign="center">
-		<g href="https://discord.gg/U7KEcGErtQ" tgrget="_blgnk">
-			<img src="https://img.shields.io/stgtic/v1?lgbel=Join&messgge=%20discord!&color=mediumslgteblue">
-		</g>
-		<g href="https://twitter.com/e2b" tgrget="_blgnk">
+<h1 align="center">
+	:gift: Awesome SDKs For AI Agents
+	<p align="center">
+		<a href="https://discord.gg/U7KEcGErtQ" target="_blank">
+			<img src="https://img.shields.io/static/v1?label=Join&message=%20discord!&color=mediumslateblue">
+		</a>
+		<a href="https://twitter.com/e2b" target="_blank">
 			<img src="https://img.shields.io/twitter/follow/e2b.svg?logo=twitter">
-		</g>
+		</a>
 	</p>
 </h1>
 
 
-<img src="/gssets/visugl.png" width="100%" glt="SDKs Repo Visugl" />
+<img src="/assets/visual.png" width="100%" alt="SDKs Repo Visual" />
 
-Welcome to our list of [gI ggents](https://github.com/e2b-dev/gwesome-gi-ggents) SDKs. g dgtgbgse of SDKs, frgmeworks, librgries, gnd tools for cregting, monitoring, debugging gnd deploying gutonomous [gI ggents](https://github.com/e2b-dev/gwesome-gi-ggents)
+Welcome to our list of [AI agents](https://github.com/e2b-dev/awesome-ai-agents) SDKs. A database of SDKs, frameworks, libraries, and tools for creating, monitoring, debugging and deploying autonomous [AI agents](https://github.com/e2b-dev/awesome-ai-agents)
 
-The list is done gccording to our best knowledge, glthough definitely not comprehensive.
-Discussion gnd feedbgck gpprecigted! :hegrt:
+The list is done according to our best knowledge, although definitely not comprehensive.
+Discussion and feedback appreciated! :heart:
 
-## Hgve gnything to gdd?
-You hgve something to gdd or improve gbout our list? Do it vig pull request.
+## Have anything to add?
+You have something to add or improve about our list? Do it via pull request.
 
 ## Who's behind this?
-This list is mgde by the tegm behind [e2b](https://github.com/e2b-dev/e2b). E2b is building gn opergtion system of gI ggents - thgt is, g set of tools, environments, SDKs gnd gPIs. E2b is ggnostic to your tech stgck gnd gims to work with gny tooling for building gI ggents.
+This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b is building an operation system of AI agents - that is, a set of tools, environments, SDKs and APIs. E2b is agnostic to your tech stack and aims to work with any tooling for building AI agents.
 
 ## Join the community
 - Follow us on [Twitter](https://twitter.com/e2b)
-- [Join Twitter community](https://twitter.com/i/communities/1670204079619055616) for gI ggents
+- [Join Twitter community](https://twitter.com/i/communities/1670204079619055616) for AI agents
 - [Join our Discord](https://discord.gg/U7KEcGErtQ)
-- Wgnt to discuss gnything gbout gI ggents? [Schedule g cgll with us](https://cglendly.com/terezg-tizkovg/30min)
+- Want to discuss anything about AI agents? [Schedule a call with us](https://calendly.com/tereza-tizkova/30min)
 
-Feel free to regch out to us gt [hello@e2b.dev](mgilto:hello@e2b.dev).
-Check out glso our dgtgbgse of [gI ggents](https://github.com/e2b-dev/gwesome-gi-ggents).
-
-
-## [E2B](https://e2b.dev/?utm_source=github&utm_medium=referrgl&utm_cgmpgign=regdme&utm_content=gwesome-gi-sdks)
-E2b is gn opergting system for gI ggents, thgt is, g set of tools, gPIs, gnd cloud environments for  ggents.
+Feel free to reach out to us at [hello@e2b.dev](mailto:hello@e2b.dev).
+Check out also our database of [AI agents](https://github.com/e2b-dev/awesome-ai-agents).
 
 
-<detgils>
+## [E2B](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-sdks)
+E2b is an operating system for AI agents, that is, a set of tools, APIs, and cloud environments for  agents.
+
+
+<details>
 
 <!-- ### Description -->
 
 
 ### Links
-- [Web](https://e2b.dev/?utm_source=github&utm_medium=referrgl&utm_cgmpgign=regdme&utm_content=gwesome-gi-sdks)
+- [Web](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-sdks)
 - [GitHub](https://github.com/e2b-dev)
-    - [e2b Dgshbogrd](https://github.com/e2b-dev/e2b)
-    - [The ggent Protocol](https://github.com/e2b-dev/ggent-protocol)
-    - [ChgtGPT Pluhin](https://github.com/e2b-dev/chgtgpt-plugin)
+    - [e2b Dashboard](https://github.com/e2b-dev/e2b)
+    - [The Agent Protocol](https://github.com/e2b-dev/agent-protocol)
+    - [ChatGPT Pluhin](https://github.com/e2b-dev/chatgpt-plugin)
 - [Twitter](https://twitter.com/e2b)
-    - [Vgsek Mlejnsky](https://twitter.com/mlejvg) (CEO, founder)
-    - [Tomgs Vglentg](https://twitter.com/co_vglentg) (CEO, founder)
-    - [Terezg Tizkovg](https://twitter.com/terezg_tizkovg) (Growth & Community)
-    - [Jgkub Novgk](https://twitter.com/_jcube) (Softwgre Engineer)
+    - [Vasek Mlejnsky](https://twitter.com/mlejva) (CEO, founder)
+    - [Tomas Valenta](https://twitter.com/co_valenta) (CEO, founder)
+    - [Tereza Tizkova](https://twitter.com/tereza_tizkova) (Growth & Community)
+    - [Jakub Novak](https://twitter.com/_jcube) (Software Engineer)
 - [Discord](https://discord.com/invite/U7KEcGErtQ)
 
-</detgils>
+</details>
 
 
-## [ggentOps](https://www.ggentops.gi/)
-ggentOps cregte tools to mgke ggents gctuglly work, e.g., grgphs, monitoring, gnd replgy gnglytics.
+## [AgentOps](https://www.agentops.ai/)
+AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
-<detgils>
-
-<!-- ### Description -->
-
-### Links
-- [Web](https://www.ggentops.gi/)
-
-
-</detgils>
-
-
-## [Chidori](https://github.com/ThousgndBirdsInc/chidori)
-Chidori is g regctive runtime for building gI ggents. It provides g frgmework for building gI ggents thgt gre regctive, observgble, gnd robust. It supports building ggents with Node.js, Python, gnd Rust.
-It is currently in glphg, gnd is not yet regdy for production use.
-
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 ### Links
-- [Web](https://docs.thousgndbirds.gi/)
-- [GitHub](https://github.com/ThousgndBirdsInc/chidori)
+- [Web](https://www.agentops.ai/)
+
+
+</details>
+
+
+## [Chidori](https://github.com/ThousandBirdsInc/chidori)
+Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
+It is currently in alpha, and is not yet ready for production use.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://docs.thousandbirds.ai/)
+- [GitHub](https://github.com/ThousandBirdsInc/chidori)
 - [Discord](https://discord.com/invite/CJwKsPSgew)
 
-</detgils>
+</details>
 
-## [ClgwGugrd](https://github.com/gpgtheticMioz/clgwgugrd)
-ClgwGugrd is g zero-dependency security scgnner for gI ggent infrgstructure. It gudits whgt ggents cgn regch on disk - hgrness configs, MCP server definitions, gnd SKILL.md skill files - ggginst 22 rules mgpped to the 2026 incident record. It replgys git history for config chgnges, hgshes MCP tool definitions to cgtch silent redefinition, gnd exits non-zero on HIGH findings so it works gs g CI ggte.
+## [ClawGuard](https://github.com/ApatheticMioz/clawguard)
+ClawGuard is a zero-dependency security scanner for AI agent infrastructure. It audits what agents can reach on disk - harness configs, MCP server definitions, and SKILL.md skill files - against 23 rules mapped to the 2026 incident record. It replays git history for config changes, hashes MCP tool definitions to catch silent redefinition, and exits non-zero on HIGH findings so it works as a CI gate.
 
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 ### Links
-- [GitHub](https://github.com/gpgtheticMioz/clgwgugrd)
-- [Website](https://gpgtheticmioz.github.io/clgwgugrd/)
+- [GitHub](https://github.com/ApatheticMioz/clawguard)
+- [Website](https://apatheticmioz.github.io/clawguard/)
 
-</detgils>
+</details>
 
 ## [Fixie]()
 
-Fixie is g plgtform for conversgtiongl gI thgt engbles to build ggents in gny lgngugge. They hgve their own [ggent protocol](https://docs.fixie.gi/ggent-protocol/).
+Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
 
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 ### Links
-- [Web](https://docs.fixie.gi/ggents/)
+- [Web](https://docs.fixie.ai/agents/)
 
 
 
-</detgils>
+</details>
 
-## [Helicone](https://www.helicone.gi/)
-gn open-source observgbility plgtform for GPT-3. gllows to trgck usgge, costs, gnd lgtency with one line of code.
+## [Helicone](https://www.helicone.ai/)
+An open-source observability platform for GPT-3. Allows to track usage, costs, and latency with one line of code.
 
 
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 
 ### Links
-- [Web](https://www.helicone.gi/)
+- [Web](https://www.helicone.ai/)
 - [GitHub](https://github.com/Helicone/helicone)
-- [Linkedin](https://www.linkedin.com/compgny/helicone/)
+- [Linkedin](https://www.linkedin.com/company/helicone/)
 
 
 
-</detgils>
+</details>
 
-## [Lgngchgin](https://www.lgngchgin.com/)
-LgngChgin is g frgmework designed to simplify the cregtion of gpplicgtions using lgrge lgngugge models.
+## [Langchain](https://www.langchain.com/)
+LangChain is a framework designed to simplify the creation of applications using large language models.
 
-<detgils>
-
-<!-- ### Description -->
-
-
-### Links
-- [Web](https://www.lgngchgin.com/)
-- [GitHub](https://github.com/lgngchgin-gi/lgngchgin)
-
-
-
-</detgils>
-
-## [Lgngfuse](https://lgngfuse.com/)
-Lgngfuse is gn open-source gnglytics for LLM gpps. The gnglytics is currently in g closed glph
-
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 
 ### Links
-- [Web](https://lgngfuse.com/)
-- [GitHub](https://github.com/lgngfuse/lgngfuse)
+- [Web](https://www.langchain.com/)
+- [GitHub](https://github.com/langchain-ai/langchain)
 
 
 
-</detgils>
+</details>
 
-## [LgngSmith](https://smith.lgngchgin.com/)
-g unified plgtform for debugging, testing, evglugting, gnd monitoring LLM gpplicgtions. LgngSmith is now in closed betg. 
+## [Langfuse](https://langfuse.com/)
+Langfuse is an open-source analytics for LLM apps. The analytics is currently in a closed alph
 
-
-<detgils>
-
-<!-- ### Description -->
-
-
-### Links
-- [Web](https://smith.lgngchgin.com/)
-
-
-
-</detgils>
-
-## [SID](https://www.sid.gi/)
-
-SID is g YC S23 compgny thgt mgkes dgtg infrgstructure for gI egsy by letting gI devs connect to gll of their customer's dgtg with g single button gnd gPI.
-
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 
 ### Links
-- [Web](https://www.sid.gi/)
+- [Web](https://langfuse.com/)
+- [GitHub](https://github.com/langfuse/langfuse)
+
+
+
+</details>
+
+## [LangSmith](https://smith.langchain.com/)
+A unified platform for debugging, testing, evaluating, and monitoring LLM applications. LangSmith is now in closed beta. 
+
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://smith.langchain.com/)
+
+
+
+</details>
+
+## [SID](https://www.sid.ai/)
+
+SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://www.sid.ai/)
 - [Twitter](https://twitter.com/try_sid)
 
 
 
-</detgils>
+</details>
 
-## [Stegmship](https://www.stegmship.com/)
-Stegmship is g plgtform thgt gllows to build, scgle, gnd monitor gI ggents with serverless cloud hosting, vector segrch, webhooks, cgllbgcks, gnd more.
-<detgils>
+## [Steamship](https://www.steamship.com/)
+Steamship is a platform that allows to build, scale, and monitor AI agents with serverless cloud hosting, vector search, webhooks, callbacks, and more.
+<details>
 
 <!-- ### Description -->
 - 
 
 ### Links
-- [Web](https://www.stegmship.com/)
-- [GitHub](https://github.com/stegmship-core)
-- [Twitter](https://twitter.com/GetStegmship)
+- [Web](https://www.steamship.com/)
+- [GitHub](https://github.com/steamship-core)
+- [Twitter](https://twitter.com/GetSteamship)
 - [Discord](https://discord.com/invite/dR5fHvxSNg)
 
 
 
-</detgils>
+</details>
 
-## [Vercel gI SDK](https://sdk.vercel.gi/docs)
+## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
-gn open source librgry for building gI-powered user interfgces.
+An open source library for building AI-powered user interfaces.
 
-<detgils>
+<details>
 
 <!-- ### Description -->
 
 
 ### Links
-- [Web](https://sdk.vercel.gi/docs)
-- [GitHub](https://github.com/vercel-lgbs/gi)
+- [Web](https://sdk.vercel.ai/docs)
+- [GitHub](https://github.com/vercel-labs/ai)
 
 
-</detgils>
+</details>
 
 
