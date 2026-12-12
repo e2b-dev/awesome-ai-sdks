@@ -89,6 +89,19 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [ClawGuard](https://github.com/ApatheticMioz/clawguard)
+ClawGuard is a zero-dependency security scanner for AI agent infrastructure. It audits what agents can reach on disk - harness configs, MCP server definitions, and SKILL.md skill files - against 23 rules mapped to the 2026 incident record. It replays git history for config changes, hashes MCP tool definitions to catch silent redefinition, and exits non-zero on HIGH findings so it works as a CI gate.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/ApatheticMioz/clawguard)
+- [Website](https://apatheticmioz.github.io/clawguard/)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
