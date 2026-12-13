@@ -74,6 +74,21 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [bead](https://bead.run)
+bead runs cloud Linux microVMs for AI agents, with snapshots, forks and pause/resume. It has an E2B-compatible API, so the open-source `e2b` SDKs work with it by setting `E2B_DOMAIN=bead.run`. It also has a `bead` CLI, an HTTP API and an MCP server.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://bead.run)
+- [Docs](https://docs.bead.run)
+- [E2B compatibility](https://docs.bead.run/e2b-compatibility)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
