@@ -187,6 +187,18 @@ SID is a YC S23 company that makes data infrastructure for AI easy by letting AI
 
 </details>
 
+## [Software Factory](https://github.com/agentrail-co/software-factory)
+
+Software Factory runs coding agents in isolated workspaces. It records each run, checks the resulting commit in a fresh offline container, and lets a reviewer approve that commit.
+
+<details>
+
+### Links
+- [Agent driver guide](https://github.com/agentrail-co/software-factory/blob/main/packages/harness/README.md)
+- [Releases](https://github.com/agentrail-co/software-factory/releases)
+
+</details>
+
 ## [Steamship](https://www.steamship.com/)
 Steamship is a platform that allows to build, scale, and monitor AI agents with serverless cloud hosting, vector search, webhooks, callbacks, and more.
 <details>
