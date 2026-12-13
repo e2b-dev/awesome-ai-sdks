@@ -60,6 +60,19 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [AgentForge](https://github.com/Rahul1613/agentforge)
+Minimal Python 3.11+ AI agent framework with direct HTTP providers, workspace-sandboxed tools, SQLite FTS5 memory, DAG planning, and multi-agent handoffs.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/Rahul1613/agentforge)
+- [Docs](https://rahul1613.github.io/agentforge/)
+- [PyPI](https://pypi.org/project/agentforge-lite/)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
