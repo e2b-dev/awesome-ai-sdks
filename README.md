@@ -170,6 +170,20 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Nodmate](https://github.com/Batterseapark-UK/nodmate)
+Nodmate is an open source (Apache-2.0) agent desk. The desk shows every AI agent on its own card, with what it is doing, what it needs from a person and what it finished. The inbox holds the decisions waiting for a person, and each card says what happens if the person says yes and shows the exact words or change in question. The person answers yes or no. Agents connect through MCP (streamable HTTP or stdio) or a REST API, with the tools request_approval, post_status and post_result.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://batterseapark.uk/notes/nodmate-one-calm-screen-for-your-agents/)
+- [Demo](https://batterseapark-uk.github.io/nodmate/)
+- [GitHub](https://github.com/Batterseapark-UK/nodmate)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
