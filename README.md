@@ -219,5 +219,4 @@ An open source library for building AI-powered user interfaces.
 
 
 </details>
-
-
+- **[Zeitgeist AI RAG & B2B Data Suite](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server)** - 10-in-1 MCP server & OpenAPI 3.0 REST gateway for AI agents to extract SEC EDGAR XBRL financials, ArXiv/PubMed paper RAG chunks, AI Search (GEO) audits, and B2B buying-intent signals without headless browsers.
