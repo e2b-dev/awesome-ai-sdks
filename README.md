@@ -220,4 +220,15 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Verovo](https://github.com/roy-tong/Verovo)
 
+Open-source local-first AI agent spend verifier, prompt-cache auditor, and token-accounting conformance toolkit (CLI, MCP, and zero-upload browser checker).
+
+<details>
+
+### Links
+- [Web](https://roy-tong.github.io/ovo/benchmark/en.html)
+- [GitHub](https://github.com/roy-tong/Verovo)
+- [Browser Checker](https://roy-tong.github.io/ovo/checkup/en.html)
+
+</details>
