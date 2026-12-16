@@ -204,6 +204,20 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 </details>
 
+## [TestMu Embody](https://www.testmuai.com/marketplace/embody/)
+TestMu Embody gives AI agents real machines through one hosted MCP server: real iPhones and Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, leased by the minute and wiped after each lease.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://www.testmuai.com/marketplace/embody/)
+- [GitHub](https://github.com/LambdaTest/embody)
+- [npm](https://www.npmjs.com/package/@testmuai/embody)
+
+</details>
+
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
 An open source library for building AI-powered user interfaces.
