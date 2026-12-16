@@ -74,6 +74,23 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [B3IQ](https://b3iq.org/platform)
+TypeScript (`@b3iq/sdk`), Python (`b3iq`), CLI (`b3iq`), and remote Streamable HTTP MCP server (`https://api.b3iq.org/mcp`) for giving AI agents isolated Linux microVM sandboxes, managed headless browsers, media rendering, durable routines, egress Vault secret injection, and serverless inference.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://b3iq.org/platform)
+- [Docs](https://docs.b3iq.org)
+- [TypeScript SDK](https://docs.b3iq.org/sdks/typescript)
+- [Python SDK](https://docs.b3iq.org/sdks/python)
+- [GitHub (Agent Skills & MCP)](https://github.com/b3-fun/b3iq-skills)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
