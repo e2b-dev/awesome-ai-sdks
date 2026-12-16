@@ -221,3 +221,16 @@ An open source library for building AI-powered user interfaces.
 </details>
 
 
+
+## [Zumpo](https://zumpo.io/mcp)
+
+A hosted OAuth 2.1 MCP server and client SDKs for reading a social publishing calendar and preparing posts for user approval.
+
+<details>
+
+### Links
+- [MCP setup](https://docs.zumpo.io/mcp-server)
+- [TypeScript SDK](https://www.npmjs.com/package/@zumpo/sdk)
+- [Python SDK](https://pypi.org/project/zumpo/)
+
+</details>
