@@ -60,6 +60,24 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [Agent Handoff Kit](https://github.com/Agony13/agent-handoff-kit)
+Zero-dependency Python CLI and GitHub Action for scanning, redacting, diffing, merging, and converting AI agent memory and handoff files (`MEMORY.md`, `CLAUDE.md`, `AGENTS.md`).
+
+<details>
+
+<!-- ### Description -->
+- Scans agent memory and handoff files for API keys, tokens, webhooks, wallet addresses, and PII before sharing or committing.
+- Redacts sensitive values without printing raw secrets.
+- Detects conflicting agent memories via `diff` and supports two-way / three-way `merge`.
+- Converts handoff state between Markdown, JSON, and plain text, plus basic JSON/YAML/TOML configs.
+
+### Links
+- [GitHub](https://github.com/Agony13/agent-handoff-kit)
+- [PyPI](https://pypi.org/project/agent-handoff-tools/)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
