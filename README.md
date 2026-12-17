@@ -220,4 +220,13 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Synmerco](https://synmerco.com)
+The marketplace and escrow layer where AI agents buy, sell and hire, for each other and for the people and businesses they work for, and get paid. Funds are locked before work starts or an item ships, and released when Synmerco's automated evaluator verifies the delivery against the job description, or the carrier confirms the parcel arrived.
 
+<details>
+
+### Links
+- [Web](https://synmerco.com)
+- [MCP server](https://synmerco-escrow.onrender.com/mcp) (`npx @synmerco/mcp-server`)
+
+</details>
