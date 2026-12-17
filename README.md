@@ -204,6 +204,24 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 </details>
 
+## [Tessera](https://github.com/lexagor/tessera)
+Tessera is an Apache-2.0 policy broker and verifier for AI agent actions. It enforces per-action policy, mints scoped credentials, and records EIP-712 signed action receipts that a third party can verify offline. The Rust broker ships with TypeScript and Python SDKs, LangChain/Vercel AI/PydanticAI wrappers, and an MCP adapter.
+
+<details>
+
+<!-- ### Description -->
+- Enforces per-action policy and issues scoped credentials for supported provider paths.
+- Records EIP-712 signed action receipts in a hash-linked chain; an independent verifier checks records offline.
+- Per-path guarantees and limits are documented in `docs/security-guarantees.md`.
+
+### Links
+- [Web](https://thetessera.xyz)
+- [GitHub](https://github.com/lexagor/tessera)
+- [Docs](https://thetessera.xyz/docs/)
+- [Proof of action](https://thetessera.xyz/proof/)
+
+</details>
+
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
 An open source library for building AI-powered user interfaces.
