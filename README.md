@@ -204,6 +204,22 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 </details>
 
+## [Tenured](https://asktenured.com)
+
+Free MCP server, API, and Agent Skill giving AI agents dated, quote-verified lessons from working specialists across marketing, SEO/AEO, product, sales, design, video, and engineering.
+
+<details>
+
+<!-- ### Description -->
+- Serves ~800-token structured playbooks with verbatim quotes, source links, and explicitly marked outdated advice over Streamable HTTP MCP (`https://asktenured.com/mcp`) and the HTTP API (`/v1/ask`).
+
+### Links
+- [Web](https://asktenured.com)
+- [GitHub](https://github.com/adamsebti/tenured-plugin)
+- [Docs](https://asktenured.com/docs)
+
+</details>
+
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
 An open source library for building AI-powered user interfaces.
