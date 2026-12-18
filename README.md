@@ -89,6 +89,19 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [CrewBee](https://github.com/CrewBeeLab/CrewBee)
+CrewBee is an open-source Agent Team definition and task execution system (`npx crewbee`) that defines multi-agent collaboration patterns as reusable 4-file Team assets, running isolated agent contexts in parallel across exploration, research, build, and multi-angle independent review constraints to trade tokens for higher project quality.
+
+<details>
+
+### Links
+- [Web](https://www.crewbee.art)
+- [GitHub](https://github.com/CrewBeeLab/CrewBee)
+- [npm](https://www.npmjs.com/package/crewbee)
+
+</details>
+
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
