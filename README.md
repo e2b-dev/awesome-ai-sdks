@@ -74,6 +74,20 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [aw](https://github.com/prettysmartdev/aw)
+Rust agent harness built from small WebAssembly hooks; write one in Rust with aw-sdk, test it with aw test and share it through any OCI registry.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/prettysmartdev/aw)
+
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
