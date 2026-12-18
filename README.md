@@ -74,6 +74,22 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [agentest](https://github.com/srpadmanabhuni/agentest)
+Offline, deterministic trace-based testing for tool-using AI agents (OpenTelemetry traces, pytest, CI, and MCP server) without an LLM judge.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [GitHub](https://github.com/srpadmanabhuni/agentest)
+- [Web](https://www.aiensured.com/agentic-ai/)
+- [Paper (arXiv:2612.11767)](https://arxiv.org/abs/2612.11767)
+
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
