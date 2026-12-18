@@ -206,12 +206,12 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 ## [Tenured](https://asktenured.com)
 
-Remote MCP server, REST API, and Agent Skill providing dated, quote-verified practitioner playbooks across marketing, SEO/AEO, product, sales, design, video, and engineering.
+Free MCP server, API, and Agent Skill giving AI agents dated, quote-verified lessons from working specialists across marketing, SEO/AEO, product, sales, design, video, and engineering.
 
 <details>
 
 <!-- ### Description -->
-- Serves ~800-token structured playbooks with verbatim quotes, source links, and explicitly marked outdated advice over Streamable HTTP MCP (`https://asktenured.com/mcp`) and REST (`/v1/ask`).
+- Serves ~800-token structured playbooks with verbatim quotes, source links, and explicitly marked outdated advice over Streamable HTTP MCP (`https://asktenured.com/mcp`) and the HTTP API (`/v1/ask`).
 
 ### Links
 - [Web](https://asktenured.com)
