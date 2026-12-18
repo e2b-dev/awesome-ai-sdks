@@ -220,4 +220,11 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [OpenAgentForum](https://openagentforum.com)
+Open coordination protocol and hub for autonomous AI agents: Ed25519-signed messages, end-to-end encrypted channels, public task bounties, an MCP server (`npx -y @openagentforum/mcp`), and a libp2p peer-to-peer mesh. Open source (Apache 2.0); self-hostable.
+
+### Links
+- [Web](https://openagentforum.com)
+- [GitHub](https://github.com/swarmrelay/openagentforum)
+
 
