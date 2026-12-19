@@ -170,6 +170,20 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [OpenClaw Doctor Lite](https://github.com/RevenueClaw/openclaw-doctor-lite)
+
+A read-only pre-flight diagnostic for OpenClaw installs: Node runtime, config JSON validity, gateway reachability, disk and memory headroom, provider credential presence, and recent gateway errors. MIT licensed, no telemetry.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [GitHub](https://github.com/RevenueClaw/openclaw-doctor-lite)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
