@@ -60,6 +60,17 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [Agent Controls Kit](https://github.com/Sovereign0011/agent-controls-kit)
+Bounded, purpose-locked, human-approved controls for AI agents that move money: budget, per-transaction cap, expiry, purpose lock, approval thresholds, kill switch, and a hash-chained audit log. Dependency-free Python with tests covering every control, plus an MCP server wrapper.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/Sovereign0011/agent-controls-kit)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
