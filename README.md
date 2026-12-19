@@ -220,4 +220,16 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Emailit MCP](https://emailit.com/products/mcp/)
+Hosted Model Context Protocol (MCP) server and Email API giving AI agents 166 tools to send transactional and marketing emails, check delivery logs, manage domains, verify addresses, and build MJML templates on EU infrastructure.
 
+<details>
+
+### Links
+- [Web](https://emailit.com/products/mcp/)
+- [Hosted MCP Endpoint](https://api.emailit.com/mcp)
+- [GitHub](https://github.com/emailit/emailit-mcp)
+- [Twitter](https://x.com/emailitcom)
+- [Discord](https://discord.emailit.com)
+
+</details>
