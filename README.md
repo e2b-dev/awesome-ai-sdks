@@ -75,7 +75,7 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 
 
 ## [bead](https://bead.run)
-bead runs cloud Linux microVMs for AI agents, with snapshots, forks and pause/resume. It has an E2B-compatible API, so the open-source `e2b` SDKs work with it by setting `E2B_DOMAIN=bead.run`. It also has a `bead` CLI, an HTTP API and an MCP server.
+bead runs cloud Linux microVMs for AI agents, with snapshots, forks and pause/resume. Use `@beadrun/sdk` for TypeScript or `beadrun` for Python. It also has a `bead` CLI, an HTTP API and an MCP server.
 
 <details>
 
@@ -84,7 +84,6 @@ bead runs cloud Linux microVMs for AI agents, with snapshots, forks and pause/re
 ### Links
 - [Web](https://bead.run)
 - [Docs](https://docs.bead.run)
-- [E2B compatibility](https://docs.bead.run/e2b-compatibility)
 
 </details>
 
