@@ -220,4 +220,20 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [Xcelcor](https://xcelcor.com)
+Free, read-only MCP server and REST API for security news: scam alerts, data breaches, exploited flaws, plus FTC-backed phone lookups, website checks and SPF/DKIM/DMARC email grading. No key or sign-up.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://xcelcor.com)
+- [MCP endpoint](https://xcelcor.com/api/mcp)
+- [API docs](https://xcelcor.com/developers)
+
+
+</details>
+
 
