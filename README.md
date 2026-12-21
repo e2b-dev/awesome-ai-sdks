@@ -194,6 +194,18 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 <!-- ### Description -->
 - 
 
+## [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk)
+
+Python SDK for recording AI interaction measurements and linking them to signed evidence when issued.
+
+<details>
+
+### Links
+- [PyPI](https://pypi.org/project/neomundi/)
+- [GitHub](https://github.com/neomundi-io/neomundi-python-sdk)
+
+</details>
+
 ### Links
 - [Web](https://www.steamship.com/)
 - [GitHub](https://github.com/steamship-core)
