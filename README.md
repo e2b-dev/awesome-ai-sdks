@@ -170,6 +170,20 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin)
+
+MartLLM is a marketplace API for calling text, image, video and audio models from competing sellers. It ships a Claude Code plugin and an MCP endpoint, and returns a price quote before a request runs so an agent can cap what it spends.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [MCP docs](https://martllm.com/docs/mcp)
+- [Pricing](https://martllm.com/llm-api-pricing)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
