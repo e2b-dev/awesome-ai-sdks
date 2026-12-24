@@ -170,6 +170,23 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Manor AI](https://github.com/manor-os/manor-ai)
+Self-hosted workspace where agents run tasks against team documents and scoped tools, and pause for human approval before sensitive actions.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://manorai.xyz/)
+- [GitHub](https://github.com/manor-os/manor-ai)
+- [Docs](https://manor-os.github.io/docs/manor-ai/)
+
+
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
