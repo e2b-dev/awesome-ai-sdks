@@ -221,3 +221,11 @@ An open source library for building AI-powered user interfaces.
 </details>
 
 
+
+## [Veselo AI](https://veselo.ai/en)
+Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, and audio/TTS models) with a hosted remote OAuth 2.1 MCP server, zero-dependency CLI (`npx veselo-ai`), and open-source SDKs for TypeScript, Python, Go, Rust, and PHP.
+
+### Links
+- [Web](https://veselo.ai/en)
+- [GitHub](https://github.com/KOLAYDER69/veselo-ai)
+- [Docs](https://veselo-ai.readthedocs.io/en/latest/)
