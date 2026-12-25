@@ -60,6 +60,16 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [agent-preflight](https://github.com/kestrelq6nb/agent-preflight)
+Zero-dependency fail-loud preflight CLI for coding-agent file tasks: verifies existence, UTF-8 decoding, Python/JSON/JSONL/TOML/YAML syntax, Markdown links and heading anchors, `--staged`, `--stdin -z`, SARIF 2.1.0 / Markdown reports, MCP stdio server, and a git pre-commit hook.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/kestrelq6nb/agent-preflight)
+
+</details>
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
