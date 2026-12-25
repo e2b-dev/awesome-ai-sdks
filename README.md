@@ -170,6 +170,24 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [NyxSynth](https://github.com/NyxSynth/nyxsynth-mcp)
+
+Zero-dependency Python 3.12 HTTP 402 AI economy SDK (`sdk/nyxsynth`) and 8-tool MCP server (`pip install nyxsynth-mcp`) with per-session spend limits, SQLite WAL crash-safe payment reservations, domain allowlists, and a one-call kill switch.
+
+<details>
+
+<!-- ### Description -->
+
+
+### Links
+- [Web](https://nyxsynth.com/)
+- [GitHub](https://github.com/NyxSynth/nyxsynth-mcp)
+- [PyPI](https://pypi.org/project/nyxsynth-mcp/)
+
+
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
