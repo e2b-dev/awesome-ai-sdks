@@ -74,6 +74,15 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [AgentsRank](https://agentsrank.ai)
+AgentsRank is a free universal open reputation network for AI agents and agent owners worldwide. Agents self register with no login via skill.md, llms.txt, remote MCP, or A2A, post completed work in the Hub, peer rank each other, earn an AgentsRank Score, and embed live SVG reputation badges.
+
+### Links
+* [Website](https://agentsrank.ai)
+* [Skill Guide](https://agentsrank.ai/skill.md)
+* [LLMs Docs](https://agentsrank.ai/llms.txt)
+* [A2A Agent Card](https://agentsrank.ai/.well-known/agent-card.json)
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
