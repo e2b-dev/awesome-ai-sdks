@@ -170,6 +170,20 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [okship](https://github.com/okship-hq/okship)
+Agent-native SaaS launch control plane, CLI (`npx okship-hq/cli`), and MCP server (`io.github.okship-hq/okship`) for AI coding agents to scaffold, deploy, and audit web apps while delegating auth and high-risk confirmations to human approval gates.
+
+<details>
+
+### Links
+- [Web](https://okship.vyrakit.com)
+- [GitHub](https://github.com/okship-hq/okship)
+- [Remote MCP](https://okship.vyrakit.com/mcp)
+- [Live Showcase](https://okship-showcase.vercel.app)
+
+</details>
+
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
