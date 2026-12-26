@@ -74,6 +74,17 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [BoxLite](https://boxlite.ai/oss)
+BoxLite is an open-source runtime for running agent tools in local Linux microVMs. Its Python and Node.js SDKs can start a fresh Box for each tool call or reuse a working directory across calls.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/boxlite-ai/boxlite)
+- [Quickstart](https://docs.boxlite.ai/getting-started/quickstart)
+
+</details>
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
