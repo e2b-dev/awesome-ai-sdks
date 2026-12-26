@@ -60,6 +60,20 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [AIVOLUTION Verify](https://github.com/MatiasGamesDEV/aivolution-verify)
+An open-source (MIT), zero-dependency deterministic verification SDK, CLI, and 11-tool read-only MCP server for AI agents, software, and games. Parses JUnit/Unity NUnit/TAP/Vitest reports, checks GameVerify FPS/1%-low telemetry, enforces non-compensatory release gates, and verifies offline Ed25519 / AIP v0.2 / in-toto DSSE proofs with zero telemetry.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://aivolution.pages.dev/onboarding)
+- [GitHub](https://github.com/MatiasGamesDEV/aivolution-verify)
+- [npm](https://www.npmjs.com/package/@aivolution-verify/mcp)
+
+</details>
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
