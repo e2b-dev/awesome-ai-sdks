@@ -105,7 +105,7 @@ Fixie is a platform for conversational AI that enables to build agents in any la
 </details>
 
 ## [Hail](https://hail.so)
-Give your AI a real phone number and email inbox. Run an AI receptionist or answering service, and handle calls, texts, and email with MCP, API, and webhooks. Build it into your app or agent with the `hail-sdk` Python package. Hail is open source (AGPLv3).
+Give your AI a real phone number and email inbox. Run an AI receptionist, support agent, sales agent, or personal assistant. Build on MCP, API, and webhooks. Build it into your app or agent with the `hail-sdk` Python package. Hail is open source (AGPLv3).
 
 <details>
 
