@@ -204,6 +204,21 @@ Steamship is a platform that allows to build, scale, and monitor AI agents with 
 
 </details>
 
+## [Uno](https://uno.place/)
+Cloud Linux Firecracker microVMs (ephemeral Instant VMs and persistent cloud computers) with REST API and OAuth 2.1 Remote MCP for AI agents.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://uno.place/)
+- [Agent Sandboxes](https://uno.place/sandboxes/)
+- [API & MCP Docs](https://uno.place/how-it-works/api-and-mcp/)
+- [GitHub](https://github.com/getuno)
+
+</details>
+
 ## [Vercel AI SDK](https://sdk.vercel.ai/docs)
 
 An open source library for building AI-powered user interfaces.
