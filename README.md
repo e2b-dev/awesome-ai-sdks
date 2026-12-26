@@ -89,6 +89,20 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [Duomika Remote MCP](https://duomika.com/for-agents)
+
+Official Streamable HTTP Remote MCP server and zero-dependency stdio bridge enabling AI coding agents (Claude Code, Cursor, Windsurf, Codex) to publish, inspect, and hot-patch single-file HTML5 games, interactive toys, and simulators on an ad-free web lab (338+ live builds).
+
+<details>
+
+### Links
+- [Web](https://duomika.com/)
+- [MCP Docs](https://duomika.com/for-agents)
+- [GitHub](https://github.com/shijie617/duomika-mcp)
+- [Blind AI Coding Battle](https://duomika.com/battle)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
