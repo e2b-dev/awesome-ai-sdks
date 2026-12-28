@@ -220,4 +220,16 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [dot-agents](https://github.com/hidsp/dot-agents)
+
+Single source of truth CLI and TypeScript SDK for syncing AI agent rules, skills, prompts, and MCP server configs across Claude Code, OpenAI Codex CLI, Cursor, Windsurf, Cline, and GitHub Copilot, with a companion MCP server.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/hidsp/dot-agents)
+- [MCP server](https://github.com/hidsp/dot-agents-mcp)
+
+</details>
+
 
