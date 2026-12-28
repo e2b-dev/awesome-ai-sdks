@@ -170,6 +170,18 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Nexez](https://nexez.ai)
+Nexez gives AI agents tools to search business offers, inspect structured listings, and validate checkout or negotiation before buyer approval.
+
+<details>
+
+### Links
+- [Web](https://nexez.ai)
+- [Docs](https://nexez.ai/agents)
+- [GitHub examples](https://github.com/nexez-ai/nexez-agent-examples)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
