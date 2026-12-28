@@ -74,6 +74,23 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [AnySearch](https://www.anysearch.com/)
+Real-time web search, vertical domain search, parallel batch search, and full-page URL content extraction to Markdown for AI agents via REST API, remote Streamable HTTP MCP server, and Agent Skill.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://www.anysearch.com/)
+- [Documentation](https://www.anysearch.com/docs)
+- [MCP Setup Guide](https://www.anysearch.com/docs/mcp-install)
+- [GitHub (MCP Server)](https://github.com/anysearch-ai/anysearch-mcp-server)
+- [GitHub (Agent Skill)](https://github.com/anysearch-ai/anysearch-skill)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
