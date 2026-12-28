@@ -60,6 +60,18 @@ E2b is an operating system for AI agents, that is, a set of tools, APIs, and clo
 </details>
 
 
+## [Alook](https://alook.ai)
+Open-source (Apache-2.0) multiplayer team chat workspace that connects local AI coding agents (Claude Code, Codex, OpenCode, Cursor, Pi) into shared team channels across desktop, web, and mobile with zero model markup.
+
+<details>
+
+### Links
+- [Web](https://alook.ai)
+- [GitHub](https://github.com/alookai/alook)
+
+</details>
+
+
 ## [AgentOps](https://www.agentops.ai/)
 AgentOps create tools to make agents actually work, e.g., graphs, monitoring, and replay analytics.
 
