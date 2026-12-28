@@ -74,6 +74,27 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [Attos](https://attos.sh)
+Usage-based billing, real-time AI token metering, and atomic `reserve`/`finalize` credit holds to cap runaway AI agent loops with exact `10^9` integer math across TypeScript, Python, Go, and Rust SDKs.
+
+<details>
+
+### Links
+- [Web](https://attos.sh)
+- [Docs](https://docs.attos.sh)
+- [GitHub](https://github.com/attos-sh)
+    - [TypeScript SDK](https://github.com/attos-sh/attos-ts)
+    - [Python SDK](https://github.com/attos-sh/attos-python)
+    - [Go SDK](https://github.com/attos-sh/attos-go)
+    - [Rust SDK](https://github.com/attos-sh/attos-rust)
+    - [Next.js AI Credits Starter](https://github.com/attos-sh/attos-nextjs-ai-credits)
+    - [FastAPI LLM Metering Starter](https://github.com/attos-sh/attos-fastapi-llm-metering)
+- [X](https://x.com/attossh)
+- [LinkedIn](https://www.linkedin.com/company/attossh/)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
