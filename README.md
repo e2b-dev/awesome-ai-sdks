@@ -221,3 +221,14 @@ An open source library for building AI-powered user interfaces.
 </details>
 
 
+
+
+## [Browslet](https://browslet.com)
+Browslet is an AI-agent-first web browser: a custom implementation of the latest Chromium stripped of consumer fluff and built for AI agent productivity, so agents use fewer system resources, finish jobs faster, and burn fewer tokens. Closed-source, paid (pay-gated download), macOS and Linux.
+<details>
+
+### Links
+- [Web](https://browslet.com)
+- [GitHub](https://github.com/GMAn0n/browslet)
+
+</details>
