@@ -170,6 +170,16 @@ A unified platform for debugging, testing, evaluating, and monitoring LLM applic
 
 </details>
 
+## [Project ALICE](https://github.com/Perry2004/project-alice)
+Drop an AI agent into a world you composed: open-source (MIT) Linux microVM simulation sandbox with a host-side DNS/HTTP/TLS gateway serving a declarative YAML world of fictional sites, files, and simulated external events.
+
+<details>
+
+### Links
+- [GitHub](https://github.com/Perry2004/project-alice)
+
+</details>
+
 ## [SID](https://www.sid.ai/)
 
 SID is a YC S23 company that makes data infrastructure for AI easy by letting AI devs connect to all of their customer's data with a single button and API.
