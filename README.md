@@ -220,4 +220,17 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [AX 3.0 Edge Commerce Starter](https://github.com/muyanaicode/ax3-edge-commerce-starter)
+Zero-dependency Cloudflare Workers starter implementing Agentic Commerce edge protocols (`llms.txt`, UCP, MCP Server Card, WebMCP, deterministic quotes, and x402).
 
+<details>
+
+### Description
+Single-file MIT starter that lets developers expose machine-readable catalogs, deterministic tiered quotes, and Streamable HTTP MCP endpoints on Cloudflare Workers in under 5 minutes without modifying origin sites.
+
+### Links
+- [GitHub](https://github.com/muyanaicode/ax3-edge-commerce-starter)
+- [AX 3.0 Readiness Leaderboard](https://pulseagent.io/leaderboard?utm_source=github-com-e2b-dev-awesome-ai-agents&utm_medium=oss_funnel&utm_campaign=ax3-edge-commerce-starter_202612)
+- [Glama MCP Listing](https://glama.ai/mcp/servers/muyanaicode/ax3-edge-commerce-starter)
+
+</details>
