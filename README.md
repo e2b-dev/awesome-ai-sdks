@@ -220,4 +220,14 @@ An open source library for building AI-powered user interfaces.
 
 </details>
 
+## [WareRushAI](https://warerushai.com/solutions/mirakl-165-marketplaces)
 
+AI-native omnichannel commerce & MCP platform connecting AI agents to 165+ Mirakl marketplaces, real-time inventory sync, and automated fulfillment.
+
+<details>
+
+### Links
+- [Web](https://warerushai.com/solutions/mirakl-165-marketplaces)
+- [GitHub](https://github.com/gastom1987-prog)
+
+</details>
