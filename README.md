@@ -74,6 +74,20 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [BatchIn](https://github.com/aw3703/batchin-public)
+Apache-2.0 SDKs, MCP server, local JSON auto-healer, ZDR guardrails, batch JSONL tools, and offline Ed25519 receipt verifier for AI agents alongside an OpenAI- and Anthropic-compatible open-weight inference gateway.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [Web](https://batchin.tech/)
+- [GitHub](https://github.com/aw3703/batchin-public)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
