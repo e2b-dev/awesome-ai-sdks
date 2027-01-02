@@ -74,24 +74,24 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
-## [APIClaw](https://github.com/nordsym/apiclaw)
-The API layer for AI agents — 22,000+ APIs via MCP
+## [APIClaw](https://apiclaw.cloud)
+APIs for agents — 27,000+ APIs via MCP
 
 <details>
 
 ### Category
-API Gateway, MCP Server, Tool Infrastructure
+API Catalog, MCP Server, Tool Infrastructure
 
 ### Description
-- **22,000+ APIs indexed** — Semantic discovery by capability, not keywords
-- **18 Direct Call providers** — Execute without managing API keys
+- **27,000+ APIs** — Agents search and call APIs directly, with hundreds callable for free
+- **Hosted MCP server** — Connect to https://apiclaw.cloud/mcp and sign in with OAuth
 - **MCP native** — Works with any MCP-compatible agent
-- **Sub-200ms responses** — Built for the agentic era
+- **CLI and HTTP** — Use the same catalog from the command line or HTTP
 
 ### Links
-- [GitHub](https://github.com/nordsym/apiclaw)
+- [Website](https://apiclaw.cloud)
+- [MCP server](https://apiclaw.cloud/mcp)
 - [npm](https://www.npmjs.com/package/@nordsym/apiclaw)
-- [Website](https://apiclaw.nordsym.com)
 
 </details>
 
