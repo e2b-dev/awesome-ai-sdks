@@ -74,6 +74,28 @@ AgentOps create tools to make agents actually work, e.g., graphs, monitoring, an
 </details>
 
 
+## [APIClaw](https://apiclaw.cloud)
+APIs for agents — 27,000+ APIs via MCP
+
+<details>
+
+### Category
+API Catalog, MCP Server, Tool Infrastructure
+
+### Description
+- **27,000+ APIs** — Agents search and call APIs directly, with hundreds callable for free
+- **Hosted MCP server** — Connect to https://apiclaw.cloud/mcp and sign in with OAuth
+- **MCP native** — Works with any MCP-compatible agent
+- **CLI and HTTP** — Use the same catalog from the command line or HTTP
+
+### Links
+- [Website](https://apiclaw.cloud)
+- [MCP server](https://apiclaw.cloud/mcp)
+- [npm](https://www.npmjs.com/package/@nordsym/apiclaw)
+
+</details>
+
+
 ## [Chidori](https://github.com/ThousandBirdsInc/chidori)
 Chidori is a reactive runtime for building AI agents. It provides a framework for building AI agents that are reactive, observable, and robust. It supports building agents with Node.js, Python, and Rust.
 It is currently in alpha, and is not yet ready for production use.
